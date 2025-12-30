@@ -11,8 +11,7 @@ dist/
 *.egg-info/
 
 # Файлы покрытия, кэши и прочие ненужные файлы
-.coverage
-*.py,cover
+.covera
 .cache/
 
 # Контрольные точки в Jupyter notebook лучше оставить в стороне
